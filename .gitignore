@@ -1,0 +1,17 @@
+# Claude data (never commit credentials)
+.claude/
+.claude-deepseek/
+.claude.json
+.credentials.json
+settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
