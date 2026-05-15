@@ -11,10 +11,10 @@ set -euo pipefail
 #
 # Quick one-liner:
 #   export DEEPSEEK_API_KEY="sk-..."
-#   curl -fsSL https://raw.githubusercontent.com/YOUR_USER/deepseekclaude/master/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/xirtus/deepseekclaude/master/install.sh | bash
 #
 # Or clone and run:
-#   git clone https://github.com/YOUR_USER/deepseekclaude.git
+#   git clone https://github.com/xirtus/deepseekclaude.git
 #   cd deepseekclaude && ./install.sh
 # =============================================================================
 

@@ -11,7 +11,7 @@ via DeepSeek's Anthropic-compatible API endpoint.
 
 ```bash
 export DEEPSEEK_API_KEY="sk-your-key-here"
-curl -fsSL https://raw.githubusercontent.com/YOUR_USER/deepseekclaude/master/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/xirtus/deepseekclaude/master/install.sh | bash
 ```
 
 Then launch:
